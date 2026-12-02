@@ -223,3 +223,17 @@ __marimo__/
 data/GRAZPEDWRI-DX.v5i.coco
 *.DS_Store
 output/
+# Computer Vision local datasets
+data/GRAZPEDWRI-DX/
+
+# Generated Level 1 images
+results/level1/enhanced/
+results/level1/canny/
+
+# Python environments and temporary files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.zip
+*.tar.gz
