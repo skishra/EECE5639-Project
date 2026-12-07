@@ -225,6 +225,8 @@ data/GRAZPEDWRI-DX.v5i.coco
 output/
 # Computer Vision local datasets
 data/GRAZPEDWRI-DX/
+data/GRAZPEDWRI-DX.fracture-only/
+*.jpg
 
 # Generated Level 1 images
 results/level1/enhanced/
